@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-white text-primary-900 transition-colors duration-300;
+  }
+  
+  .dark body {
+    @apply bg-primary-900 text-primary-50;
+  }
+}
+
+@layer utilities {
+  .gradient-text {
+    @apply bg-gradient-to-r from-accent-600 via-accent-500 to-accent-700 bg-clip-text text-transparent;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:scale-[1.02] hover:shadow-xl;
+  }
+  
+  .section-light {
+    @apply bg-primary-50 dark:bg-primary-800 transition-colors duration-300;
+  }
+}
